@@ -84,6 +84,21 @@
       }
     },
     "flake-compat": {
+      "locked": {
+        "lastModified": 1767039857,
+        "narHash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns=",
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "rev": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "flake-compat",
+        "type": "github"
+      }
+    },
+    "flake-compat_2": {
       "flake": false,
       "locked": {
         "lastModified": 1672831974,
@@ -121,11 +136,11 @@
     "hackage": {
       "flake": false,
       "locked": {
-        "lastModified": 1796342165,
-        "narHash": "sha256-HyNPgDzuOmG+4Y+PcWn1KQJigIaLgriKnvjuK/I3GAo=",
+        "lastModified": 1796019734,
+        "narHash": "sha256-YbjgxRyqvd4vTLuHEdFHNo62xaNBOI8+bVB499Dh85s=",
         "owner": "ican-group",
         "repo": "hackage.nix",
-        "rev": "0a949d049f3d73fd8bd25bdc6c7e44a810322c88",
+        "rev": "9c3f5f3a699d49c98c724ba7fd818021c1e2f584",
         "type": "github"
       },
       "original": {
@@ -137,11 +152,11 @@
     "hackage-for-stackage": {
       "flake": false,
       "locked": {
-        "lastModified": 1796342136,
-        "narHash": "sha256-hDzrO5MJxFLuFiK1wYg5NH6w4wFrEkeoCTrkJsI+BEM=",
+        "lastModified": 1796019692,
+        "narHash": "sha256-CKMH567+ig+etWNradTo8Ngx+60gbvydrs+r1O0Ci0Q=",
         "owner": "ican-group",
         "repo": "hackage.nix",
-        "rev": "810912178a6032ccbdbda390c1e50374ce046366",
+        "rev": "01f19cb2bfa4a34607c40ce785b64272dad5ee7d",
         "type": "github"
       },
       "original": {
@@ -190,7 +205,7 @@
         "cabal-36": "cabal-36",
         "cabal-doctest": "cabal-doctest",
         "cardano-shell": "cardano-shell",
-        "flake-compat": "flake-compat",
+        "flake-compat": "flake-compat_2",
         "hackage": "hackage",
         "hackage-for-stackage": "hackage-for-stackage",
         "hackage-internal": "hackage-internal",
@@ -214,6 +229,7 @@
         "hyper-linux": "hyper-linux",
         "iserv-proxy": "iserv-proxy",
         "nixpkgs": [
+          "nix-haskell",
           "haskell-nix",
           "nixpkgs-unstable"
         ],
@@ -229,18 +245,16 @@
         "stackage": "stackage"
       },
       "locked": {
-        "lastModified": 1796347397,
-        "narHash": "sha256-UnaT2yoxXAbM9eQLCZcCQ+lR3gls+BYrIk8f4j18NFg=",
-        "owner": "ican-group",
-        "repo": "haskell.nix",
-        "rev": "c58357188878380c9f478fc908bd45762c11172f",
-        "type": "github"
+        "path": "pins/haskell-nix",
+        "type": "path"
       },
       "original": {
-        "owner": "ican-group",
-        "repo": "haskell.nix",
-        "type": "github"
-      }
+        "path": "pins/haskell-nix",
+        "type": "path"
+      },
+      "parent": [
+        "nix-haskell"
+      ]
     },
     "head-hackage": {
       "flake": false,
@@ -516,6 +530,7 @@
     "hyper-linux": {
       "inputs": {
         "nixpkgs": [
+          "nix-haskell",
           "haskell-nix",
           "nixpkgs"
         ]
@@ -550,6 +565,45 @@
         "repo": "iserv-proxy",
         "type": "github"
       }
+    },
+    "nix-haskell": {
+      "inputs": {
+        "flake-compat": "flake-compat",
+        "haskell-nix": "haskell-nix",
+        "nixpkgs": "nixpkgs",
+        "sandstone": "sandstone"
+      },
+      "locked": {
+        "lastModified": 1796304172,
+        "narHash": "sha256-8TE6phV+aZYeNWxMITJhvJCkYDkaf9EMZChPKag1jQI=",
+        "ref": "refs/heads/main",
+        "rev": "75f531a9c86e2e02cac3f2e4e3ac17c42cfa94df",
+        "revCount": 221,
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/reflex-frp/nix-haskell"
+      },
+      "original": {
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/reflex-frp/nix-haskell"
+      }
+    },
+    "nixpkgs": {
+      "inputs": {
+        "upstream": "upstream"
+      },
+      "locked": {
+        "path": "pins/nixpkgs",
+        "type": "path"
+      },
+      "original": {
+        "path": "pins/nixpkgs",
+        "type": "path"
+      },
+      "parent": [
+        "nix-haskell"
+      ]
     },
     "nixpkgs-2305": {
       "locked": {
@@ -699,21 +753,36 @@
     "root": {
       "inputs": {
         "flake-utils": "flake-utils",
-        "haskell-nix": "haskell-nix",
+        "nix-haskell": "nix-haskell",
         "nixpkgs": [
+          "nix-haskell",
           "haskell-nix",
           "nixpkgs-unstable"
         ]
       }
     },
+    "sandstone": {
+      "flake": false,
+      "locked": {
+        "path": "pins/sandstone",
+        "type": "path"
+      },
+      "original": {
+        "path": "pins/sandstone",
+        "type": "path"
+      },
+      "parent": [
+        "nix-haskell"
+      ]
+    },
     "stackage": {
       "flake": false,
       "locked": {
-        "lastModified": 1796339574,
-        "narHash": "sha256-OIMnGsmVi0tUz17roGbf3o0ROFnVawPxb5RDe3OCOcA=",
+        "lastModified": 1796017172,
+        "narHash": "sha256-f+52fulBFGDul3om3JUTVOeK0pePOPAbE6yCXdnsi5Q=",
         "owner": "ican-group",
         "repo": "stackage.nix",
-        "rev": "67c3970f677e6b6642cb68b12e0f75af662176f5",
+        "rev": "7111cc12b13dfc5bad9a220853afe84507d89bb6",
         "type": "github"
       },
       "original": {
@@ -734,6 +803,22 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
+        "type": "github"
+      }
+    },
+    "upstream": {
+      "locked": {
+        "lastModified": 1794165970,
+        "narHash": "sha256-XuAV2cUwaod3Bt4XFVqiXz3v1w2ex16W6Sv4S7EWres=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "ac588ef1c914865dad517b337ea0eb9694a4021c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "ac588ef1c914865dad517b337ea0eb9694a4021c",
         "type": "github"
       }
     }
