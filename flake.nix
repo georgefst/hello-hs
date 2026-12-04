@@ -33,7 +33,7 @@
                     ]
                     ++ final.lib.optionals final.stdenv.hostPlatform.isLinux [
                       # p.musl64
-                      # p.aarch64-multiplatform
+                      p.aarch64-multiplatform
                     ]
                   );
                 shell.tools.cabal = "latest";
