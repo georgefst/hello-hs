@@ -29,7 +29,7 @@
                   p:
                   final.lib.optionals final.stdenv.hostPlatform.isx86_64 (
                     [
-                      # p.wasi32
+                      p.wasi32
                     ]
                     ++ final.lib.optionals final.stdenv.hostPlatform.isLinux [
                       # p.musl64

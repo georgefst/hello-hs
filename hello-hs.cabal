@@ -28,7 +28,8 @@ executable hello-hs
         RecordWildCards
         ViewPatterns
     ghc-options:
-        -threaded
         -Wall
+    if !arch(wasm32)
+        ghc-options: -threaded
     build-depends:
         base >=4.14,
