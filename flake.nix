@@ -4,11 +4,10 @@
   inputs.nixpkgs.follows = "haskell-nix/nixpkgs-unstable";
   inputs.flake-utils.url = "github:numtide/flake-utils";
   outputs =
-    {
-      nixpkgs,
-      flake-utils,
-      haskell-nix,
-      ...
+    { nixpkgs
+    , flake-utils
+    , haskell-nix
+    , ...
     }:
     flake-utils.lib.eachSystem
       [
