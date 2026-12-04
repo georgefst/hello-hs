@@ -1,12 +1,8 @@
 {
   description = "Basic Haskell flake";
   inputs.haskell-nix.url = "github:input-output-hk/haskell.nix";
-  inputs.nixpkgs.follows = "haskell-nix/nixpkgs-2511";
+  inputs.nixpkgs.follows = "haskell-nix/nixpkgs-unstable";
   inputs.flake-utils.url = "github:numtide/flake-utils";
-  inputs.hls-head = {
-    url = "github:haskell/haskell-language-server";
-    flake = false;
-  };
   outputs =
     inputs@{
       self,
@@ -43,9 +39,7 @@
                     ]
                   );
                 shell.tools.cabal = "latest";
-                shell.tools.haskell-language-server = {
-                  src = inputs.hls-head;
-                };
+                shell.tools.haskell-language-server = "latest";
                 shell.withHoogle = false;
               };
             })
