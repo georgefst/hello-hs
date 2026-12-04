@@ -231,13 +231,13 @@
       "locked": {
         "lastModified": 1796347397,
         "narHash": "sha256-UnaT2yoxXAbM9eQLCZcCQ+lR3gls+BYrIk8f4j18NFg=",
-        "owner": "input-output-hk",
+        "owner": "ican-group",
         "repo": "haskell.nix",
         "rev": "c58357188878380c9f478fc908bd45762c11172f",
         "type": "github"
       },
       "original": {
-        "owner": "input-output-hk",
+        "owner": "ican-group",
         "repo": "haskell.nix",
         "type": "github"
       }
