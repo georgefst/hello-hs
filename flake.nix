@@ -1,6 +1,6 @@
 {
   description = "Basic Haskell flake";
-  inputs.nix-haskell.url = "git+https://github.com/reflex-frp/nix-haskell?submodules=1";
+  inputs.nix-haskell.url = "git+https://github.com/georgefst/nix-haskell?ref=hls-2&submodules=1";
   inputs.nixpkgs.follows = "nix-haskell/haskell-nix/nixpkgs-unstable";
   inputs.flake-utils.url = "github:numtide/flake-utils";
   outputs =

@@ -574,19 +574,20 @@
         "sandstone": "sandstone"
       },
       "locked": {
-        "lastModified": 1796304172,
-        "narHash": "sha256-8TE6phV+aZYeNWxMITJhvJCkYDkaf9EMZChPKag1jQI=",
-        "ref": "refs/heads/main",
-        "rev": "75f531a9c86e2e02cac3f2e4e3ac17c42cfa94df",
-        "revCount": 221,
+        "lastModified": 1796163012,
+        "narHash": "sha256-XDio+XsjhpOjPNMPj1gGG0SDeCgkbT/+1pK4667TQ+g=",
+        "ref": "hls-2",
+        "rev": "1415d8fc16413a13bb4e6100e47c27f0c679d7a6",
+        "revCount": 217,
         "submodules": true,
         "type": "git",
-        "url": "https://github.com/reflex-frp/nix-haskell"
+        "url": "https://github.com/georgefst/nix-haskell"
       },
       "original": {
+        "ref": "hls-2",
         "submodules": true,
         "type": "git",
-        "url": "https://github.com/reflex-frp/nix-haskell"
+        "url": "https://github.com/georgefst/nix-haskell"
       }
     },
     "nixpkgs": {
